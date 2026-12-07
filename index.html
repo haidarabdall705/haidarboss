@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حيدر عبدالله محمد | مطور برمجيات ومواقع من السودان</title>
+  <meta name="description" content="حيدر عبدالله محمد من السودان — مبرمج ومطور ويب يعمل بلغات C++ وHTML وPython مع مكتبات خاصة لكل لغة لرفع المشاريع.">
+  <meta name="keywords" content="حيدر عبدالله محمد, حيدر عبدالله, حيدر, السودان, C++, HTML, Python, مطور ويب, برمجة">
+  <meta name="author" content="حيدر عبدالله محمد">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "حيدر عبدالله محمد",
+    "alternateName": ["حيدر عبدالله", "حيدر", "Haidar Abdallh Mohmmed"],
+    "nationality": {
+      "@type": "Country",
+      "name": "السودان"
+    },
+    "email": "mailto:w.haidar249@gmail.com",
+    "telephone": "+21622523717",
+    "knowsLanguage": ["ar", "en"],
+    "knowsAbout": ["C++", "HTML", "Python"]
+  }
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="top-bar">
+      <button id="langBtn" type="button">English</button>
+      <button id="themeBtn" type="button" aria-label="تبديل الوضع">🌙</button>
+    </div>
+
+    <img src="profile.jpg" alt="حيدر عبدالله محمد من السودان" class="avatar">
+
+    <div class="typing-box">
+      <span id="typingText"></span><span class="cursor">|</span>
+    </div>
+
+    <div class="hero-info">
+      <h1 id="nameTitle">حيدر عبدالله محمد</h1>
+      <p id="originBadge" class="origin">من السودان</p>
+      <p id="bioText" class="bio">
+        مبرمج ومطور ويب أعمل بلغات C++ وHTML وPython، أبني مشاريعي وأنظمها في مكتبات مستقلة لكل لغة مع دعم اللغتين العربية والإنجليزية.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="card">
+      <h2 id="libsTitle">مكاتب اللغات البرمجية ورفع المشاريع</h2>
+      <p id="libsDesc" class="section-note">
+        كل لغة برمجية لها مكتبتها الخاصة لتنظيم الأدوات وحفظ ورفع المشاريع بوضوح:
+      </p>
+
+      <div class="lang-grid">
+        <!-- مكتبة C++ -->
+        <article class="lang-box">
+          <div class="lang-header">
+            <span class="badge cpp">C++</span>
+            <h3 id="cppTitle">مكتبة لغة C++ الخاصة بالمشاريع</h3>
+          </div>
+          <ul id="cppList">
+            <li>الأساسيات والمنطق البرمجي، الشروط، الحلقات، والدوال</li>
+            <li>تطبيقات نصية وأنظمة حسابات ومحاكاة العمليات البنكية</li>
+            <li>مجلد رفع مشاريع C++: حفظ ملفات (.cpp) وتوثيق كل مشروع</li>
+          </ul>
+          <form class="upload-box" data-lang="C++">
+            <label for="cppUpload" class="upload-label">رفع مشروع C++</label>
+            <input id="cppUpload" type="file" accept=".cpp,.h,.hpp,.txt,.zip" multiple>
+            <button type="submit" class="upload-btn">إضافة إلى مكتبة C++</button>
+            <ul class="uploaded-list"></ul>
+          </form>
+        </article>
+
+        <!-- مكتبة HTML -->
+        <article class="lang-box">
+          <div class="lang-header">
+            <span class="badge html">HTML</span>
+            <h3 id="htmlTitle">مكتبة لغة HTML الخاصة بالمشاريع</h3>
+          </div>
+          <ul id="htmlList">
+            <li>هيكلة الصفحات والنماذج والروابط والقوائم بدقة</li>
+            <li>تحسين العناوين والبيانات الوصفية للظهور باسم حيدر عبدالله محمد</li>
+            <li>مجلد رفع مشاريع HTML: حفظ ملفات (.html) وصفحات الويب</li>
+          </ul>
+          <form class="upload-box" data-lang="HTML">
+            <label for="htmlUpload" class="upload-label">رفع مشروع HTML</label>
+            <input id="htmlUpload" type="file" accept=".html,.htm,.txt,.zip" multiple>
+            <button type="submit" class="upload-btn">إضافة إلى مكتبة HTML</button>
+            <ul class="uploaded-list"></ul>
+          </form>
+        </article>
+
+        <!-- مكتبة Python -->
+        <article class="lang-box">
+          <div class="lang-header">
+            <span class="badge py">Python</span>
+            <h3 id="pyTitle">مكتبة لغة Python الخاصة بالمشاريع</h3>
+          </div>
+          <ul id="pyList">
+            <li>البرمجة الهيكلية والسكربتات ومعالجة البيانات</li>
+            <li>تنظيم الملفات والتمارين العملية بلغة Python</li>
+            <li>مجلد رفع مشاريع Python: حفظ ملفات (.py) وحزم المشاريع</li>
+          </ul>
+          <form class="upload-box" data-lang="Python">
+            <label for="pyUpload" class="upload-label">رفع مشروع Python</label>
+            <input id="pyUpload" type="file" accept=".py,.txt,.csv,.json,.zip" multiple>
+            <button type="submit" class="upload-btn">إضافة إلى مكتبة Python</button>
+            <ul class="uploaded-list"></ul>
+          </form>
+        </article>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 id="spokenTitle">اللغات</h2>
+      <div class="spoken-grid">
+        <div class="spoken-item">
+          <strong id="arLang">العربية</strong>
+          <span id="arLevel">اللغة الأساسية</span>
+        </div>
+        <div class="spoken-item">
+          <strong id="enLang">الإنجليزية (English)</strong>
+          <span id="enLevel">لغة ثانية للتقنية والبرمجة</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card contact-card">
+      <h2 id="contactTitle">بيانات التواصل</h2>
+      <p id="contactDesc" class="section-note">تواصل مع حيدر عبدالله محمد مباشرة عبر الوسائل التالية:</p>
+
+      <div class="msg-lang-bar">
+        <span id="msgLangLabel" class="msg-lang-label">اختر لغة الرسالة:</span>
+        <div class="msg-lang-btns" role="group" aria-label="لغة الرسالة">
+          <button type="button" class="msg-lang-btn active" data-msg-lang="ar">العربية</button>
+          <button type="button" class="msg-lang-btn" data-msg-lang="en">English</button>
+        </div>
+      </div>
+
+      <div class="contact-list">
+        <a id="whatsappLink" href="https://wa.me/21622523717?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AD%D9%8A%D8%AF%D8%B1%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D9%85%D8%AD%D9%85%D8%AF%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83." target="_blank" rel="noopener noreferrer" class="contact-item whatsapp">
+          <span class="icon">💬</span>
+          <div>
+            <strong id="waLabel">واتساب (WhatsApp)</strong>
+            <span dir="ltr">21622523717</span>
+          </div>
+        </a>
+
+        <a id="emailLink" href="mailto:w.haidar249@gmail.com?subject=%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%20%D8%AD%D9%8A%D8%AF%D8%B1%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D9%85%D8%AD%D9%85%D8%AF&body=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AD%D9%8A%D8%AF%D8%B1%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D9%85%D8%AD%D9%85%D8%AF%D8%8C" class="contact-item email">
+          <span class="icon">✉️</span>
+          <div>
+            <strong id="emailLabel">البريد الإلكتروني</strong>
+            <span>w.haidar249@gmail.com</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p id="footerText">© 2026 حيدر عبدالله محمد — من السودان</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
